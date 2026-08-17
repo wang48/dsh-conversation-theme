@@ -1,0 +1,22 @@
+{
+  "name": "dsh-conversation-theme",
+  "version": "0.2.0",
+  "description": "Configurable background preset for the right-side conversation surface: pure black, common dark/light IDE palettes, or the official default.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "license": "MIT",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}

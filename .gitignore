@@ -1,0 +1,6 @@
+# Machine-local dependency links (point into the DSH app installation)
+node_modules/
+
+# OS / editor noise
+.DS_Store
+*.log

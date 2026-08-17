@@ -1,0 +1,9 @@
+# dsh-conversation-theme bundle patch.
+#
+# Registers the plugin as one host loader entry. The entry's host half only
+# registers the settings namespace (lib/index.js); the client-modules scanner
+# picks up this package's `dsh.client` declaration and serves lib/client.js
+# to the browser at /plugins/dsh-conversation-theme/client.js.
+- insert:
+    - id: conversation-theme
+      name: dsh-conversation-theme
